@@ -22,6 +22,10 @@ Der Rueckmeldepunkt hat geliefert: Donny meldet am 29.07 eine belastbare Maria-S
 
 Zusaetzlich laufen bei Donny drei neue Identitaeten fuer das Trio. Diese sind bereits bezahlt und fuer Anfang August angepeilt. Wichtig: Wenn das Trio die neuen Identitaeten wirklich integriert, muss das als eigener Schritt explizit beauftragt werden, weil dann die alte Identitaetslinie getrennt eingefroren werden muss. Bis zur Integration bleiben die neuen Identitaeten reine "Papiertiger".
 
+Am 09.08 entscheidet das Trio, neue SINs und Melbourne als Ziel anzustreben und fuer sein Umfeld als tot zu gelten. Donny schreibt sie fuer vier Wochen wegen Menstruationsbeschwerden krank. Lala organisiert SINs; ob diese mit Donnys bestehenden Identitaeten zusammenhaengen, bleibt offen. Integration und fingierter Tod sind noch nicht umgesetzt.
+
+Am 11.08 heisst es nach Georges Rueckkehr, seine Mutter habe bereits SINs organisiert und Elias werde das Trio in Ruhe lassen. Art, Bedingungen, Sicherheit und Zusammenspiel mit Lalas sowie Donnys Identitaetswegen sind ungeklaert; die Aussage ist keine unabhaengige Bestaetigung von Elias' Verhalten.
+
 **Naechster Trigger:**
 Donny liefert Nachlauf zur Maria-/Auftraggeberlinie oder Fertigmeldung der drei Identitaeten. Das Trio will ausserdem mit ihm ueber Ton-/Audiohilfe fuer kleine Rooftop-Auftritte sprechen, nachdem seine Velvet-Werbung zu unkontrollierbarer Aufmerksamkeit fuehrte. Fisto/Walter werden aus Charaktersicht nicht weiterverfolgt. Fuer die Nutzung der Identitaeten ist danach ein separater Integrationsauftrag noetig.
 
@@ -66,7 +70,7 @@ Hohe Sichtbarkeit durch Promo kann mit Sicherheits-/Elterndruck kollidieren; zus
 Im Golfclub-/Golden-Hint-Block bietet Elias dem Trio laut Ely-Sicht Freikauf aus Arasaka/Biotechnica an, koppelt den Ausstieg aber an neue NUSA-gebundene SINS. Als Gegenleistung will er verwertbare Informationen ueber Walter als Druckmittel gegen Arasaka. Zusaetzlich setzt er als politische Linie, dass sich das Trio nicht von Trump kaufen lassen und nach Moeglichkeit Trumps Team im Rennen ausbremsen soll.
 
 **Naechster Trigger:**
-Abendessen mit Bertram am 09.08., 18:00; Treffen mit Thomas am 10.08., 20:00, im Rose Garden. Lauri will Thomas gegenueber die versehentliche Weitergabe seiner privaten Schokoladenvorliebe beichten. Der Walter-Operationskontakt vom 07.08 ist erfolgt, aber seine genaue Struktur und Kooperation bleiben unklar. Danach Rueckmeldung des Trios auf den Dealrahmen mit klarer Grenzfrage: Ist ein Freikauf ohne NUSA-SIN-Bindung moeglich und kompatibel mit dem Ziel Night-City-Buergerschaft?
+Das Abendessen mit Bertram am 09.08 hat stattgefunden; das Trio lehnt danach eine neue NUSA- oder Biotechnica-Bindung ab und plant neue SINs sowie Melbourne. Ely und Lauri treffen Thomas am 10.08 im Rose Garden. Ely nennt versehentlich eine nicht naeher bezeichnete Information; nach Lauris Sicht meldet Thomas sie an Elias. Seine Loyalitaet zu Elias belastet Lauris Bereitschaft zur Freundschaft. Der Walter-Operationskontakt vom 07.08 ist erfolgt, seine weitere Rolle im neuen Plan ungeklaert.
 
 **Moegliche Komplikation:**
 Der Deal kann in eine neue Abhaengigkeit kippen, falls Fristen/Bedingungen unklar bleiben oder die Walter-Infoforderung das Trio in direkten Gegenverkehr mit Arasaka zieht. Zusatzproblem seit Golden Hint: NC-Buergerschaft und NUSA-SIN-Pfad sind aktuell nicht deckungsgleich. Neuer Druckhebel seit 29.07-Separee: Elias nutzt ein altes Bandvideo gegen George; Authentizitaet und Kontextgewicht muessen vor operativen Zusagen sauber geklaert werden.
@@ -97,6 +101,8 @@ Verwaltungs-/Besitzdruck eskaliert oder zieht Folgeauflagen nach sich (Freikauf,
 ## Aldecaldos (Lala / Rettungsmarker)
 **Angebot aktiv (ARBEITSSTAND):**
 Lala hat fuer den 03.08 einen klaren Sicherungsrahmen angeboten: Wenn zwischen 10:00 und 12:00 kein Lebenszeichen von Lauri kommt, greifen die Aldecaldos ein. Das ist kein beauftragter Job, aber ein aktiver Rueckhalt-/Interventionskorridor. Neuer Nachlauf vom 29.07: Walter hat die gesicherte Leitung bei Lala getroffen (ohne Durchbruch), der Kanal wurde gekappt; 500 Eddies gingen fuer den Cut ab, eine neue Leitung kostet extra. Parallel setzt Lala einen persoenlichen Marker: Statt Geld will sie eine Jackenstickerei (Aldecaldos-Zeichen plus THoC-Zeichen darunter).
+
+Am 09.08 sucht das Trio Unterstuetzung fuer neue SINs; Lala organisiert sie. Die Mitschrift nennt zusaetzlich "Maroko zum nachreisen", ohne dessen Bedeutung eindeutig zu machen. Ob diese SINs Donnys Identitaetsauftrag ergaenzen oder ersetzen, bleibt offen.
 
 **Naechster Trigger:**
 03.08, 10:00-12:00 Kommunikationsfenster; davor Aufbau eines frischen gesicherten Kanals und Abstimmung zur Jackenstickerei (Unterstoff/Farbwunsch liegt bereits als Bildreferenz vor).

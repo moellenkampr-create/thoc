@@ -346,6 +346,11 @@ Diese Datei sammelt Formulierungen, Anreden, Regelphrasen und atmosphaerische Ma
 - Geschenkmarker: Halsketten aus alter Fahrradkette mit rotem Blutharz-Stein (self-made statt Luxusgeschenk)
 - Sleep-Inducer-Marker: "1 Stunde wie 8" bei begrenzter Wochenfrequenz
 
+### 11. August: Rueckkehr und SIN-Konflikt (Lauri, ARBEITSSTAND)
+- Ely: "Wir haben so viel geplant, uns so viele Gedanken gemacht, ueberlegt, wie wir das machen sollen, und zwar ZUSAMMEN, und jetzt ist alles anders, du buegelst einfach ueber alles drueber und beschliesst ALLEIN was anderes?"
+- George: "Ihr kennt meine Mutter nicht."
+- Lauri erinnert Marias Familienfoto als Moment, in dem niemand versucht, jemand anderes zu sein.
+
 ## 7. Arbeitsregel fuer spaetere Pflege
 **KANON**
 - Wenn eine Formulierung beim Wiederlesen sofort Figur, Szene oder Beziehungsdynamik traegt, gehoert sie hierher, auch wenn sie bereits in einer Strukturdatei inhaltlich enthalten ist.
