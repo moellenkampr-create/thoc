@@ -9,7 +9,7 @@ Dieser Leitfaden fasst die offiziellen Foundry-VTT-Dokumentationspunkte zusammen
 - DataModel-Architektur: https://foundryvtt.com/article/v10-data-model/
 - Offener Beispielcode: https://github.com/foundryvtt/dnd5e
 
-Die API-Dokumentation ist versionsgebunden. Fuer dieses Ruleset ist die v14-API die primaere Referenz. Aeltere API-Artikel duerfen nur fuer Migrations- oder Hintergrundfragen herangezogen werden.
+Die API-Dokumentation ist versionsgebunden. Fuer dieses Ruleset ist die v14-API die primaere Referenz. Die aktuelle geprüfte Stable-Version ist 14.371. ApplicationV1-Sheets bleiben aus Kompatibilitätsgründen bestehen, bis eine vollständige V2-Migration getrennt getestet wird.
 
 ## 1. Systemstruktur und lokales Testen
 
@@ -110,18 +110,7 @@ Beim Hinzufuegen eines Feldes muessen typischerweise alle betroffenen Ebenen gep
 
 Buttons mit `data-action` brauchen eine passende Registrierung in `activateListeners()` und eine Methode in der Sheet-Klasse. Eine sichtbare Schaltflaeche ohne Listener ist keine vollstaendige Funktion.
 
-Die aktuelle Character-Sheet-EP-Berechnung folgt dem bestaetigten Regelstand:
-
-- Jede natuerliche Attributstufe wird relativ zum menschlichen Basiswert 2 mit 30 EP berechnet.
-- Eine Senkung unter 2 erzeugt entsprechend eine negative EP-Position beziehungsweise Gutschrift.
-- Leitattribute sind abgeleitet und haben keine eigenen EP-Kosten.
-- Fertigkeitskosten werden als `learnCostEp pro Stufe * level * applicationClass-Multiplikator` berechnet.
-- Kampffertigkeiten verwenden den Multiplikator 1,25, Aktionsfertigkeiten 1,00 und Flufffertigkeiten 0,50.
-- Manöver und Quickhacks sind kostenfreie Software-/Technikoptionen und werden nicht in die EP-Summe aufgenommen.
-- Cyberware, Talismane und sonstige Items werden nur dann in die EP-Summe aufgenommen, wenn dafür eine bestätigte Regel und ein eigener Kostenpfad festgelegt ist.
-- Fokus- und alte Boni-/Mali-Modifikatoren werden nicht mehr automatisch auf die EP-Summe angewendet.
-
-Wenn der Regeltext die konkrete Wirkung der Ausrichtung auf Attributkosten festlegt, muss diese Liste zusammen mit dem Berechnungstest aktualisiert werden.
+EP-Kosten werden fuer die aktuelle Character-Sheet-Ansicht nicht berechnet oder angezeigt. Die ausschliessliche EP-Regellogik bleibt in den Regeln und strukturierten Daten dokumentiert; technische Sheet-Aenderungen duerfen keine alten EP-Felder oder Neuberechnungsaktionen reaktivieren.
 
 ## 6. Compendium-Packs
 

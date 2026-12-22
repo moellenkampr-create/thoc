@@ -30,6 +30,16 @@ test("character overview includes attributes and removes the attributes tab", ()
   assert.equal((activeSheet.match(/data-tab="attributes"/g) || []).length, 0);
 });
 
+test("Foundry 14.371 compatibility and legacy cleanup markers", () => {
+  const manifest = JSON.parse(read("system.json"));
+  const characterSheet = read("templates/actors/character-sheet.hbs");
+  const logic = read("scripts/sheets/character-sheet.mjs");
+
+  assert.equal(manifest.compatibility.verified, "14.371");
+  assert.doesNotMatch(characterSheet, /Legacy attribute markup retained|data-tab="attributes"/);
+  assert.doesNotMatch(logic, /_getLeadAttributeGroups|_buildDerivedLeadAttributes|_buildResistanceValues|_buildInitiativeValues/);
+});
+
 test("character template exposes Adaptability without the retired modifier fields", () => {
   const template = JSON.parse(read("template.json"));
   const character = template.Actor.character;

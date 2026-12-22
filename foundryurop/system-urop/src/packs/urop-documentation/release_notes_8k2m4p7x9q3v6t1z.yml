@@ -40,6 +40,15 @@ pages:
         <li><code>git diff --check</code>, Commit und Push ausfuehren.</li>
         <li>In Foundry ueber die Manifest-URL aktualisieren und Pack sowie Journal pruefen.</li>
         </ol>
+        <h2>0.1.58 - 2026-12-22</h2>
+        <h3>Geaendert</h3>
+        <ul>
+        <li>Foundry-Kompatibilität auf <code>14.371</code> aktualisiert.</li>
+        <li>Veraltete EP-Berechnungshinweise und kommentiertes Legacy-Attributmarkup entfernt.</li>
+        <li>Unregistrierte Alt-Sheet-Dateien und nicht verwendete Character-Helfer bereinigt.</li>
+        </ul>
+        <h3>Migration erforderlich</h3>
+        <p>Nein.</p>
         <h2>0.1.57 - 2026-12-22</h2>
         <h3>Geaendert</h3>
         <ul>

@@ -355,30 +355,6 @@ export class UropCharacterSheet extends ActorSheet {
     this._applyLockState(html);
   }
 
-  _getLeadAttributeGroups() {
-    return {
-      koerper: ["staerke", "grobmotorik", "feinmotorik", "konstitution"],
-      geist: ["analyse", "willenskraft", "aufmerksamkeit", "intuition"],
-      praesenz: ["ausdruck", "empathie", "dominanz", "resonanz"]
-    };
-  }
-
-  _buildDerivedLeadAttributes(attributeValues) {
-    return buildDerivedLeadAttributes(attributeValues);
-  }
-
-  _getDerivedLeadAttributeValue(attributeKey) {
-    return toFiniteNumber(this.leadAttributeDerived?.[attributeKey] ?? 0);
-  }
-
-  _buildResistanceValues(derivedLeadAttributes) {
-    return buildResistanceValues(derivedLeadAttributes);
-  }
-
-  _buildInitiativeValues(derivedLeadAttributes) {
-    return buildInitiativeValues(derivedLeadAttributes);
-  }
-
   _toFiniteNumber(value, fallback = 0) {
     return toFiniteNumber(value, fallback);
   }

@@ -1,5 +1,16 @@
 # URoP Foundry Release Notes
 
+## [0.1.58] - 2026-12-22
+
+### Changed
+- Foundry-Kompatibilität auf `14.371` aktualisiert.
+- Veraltete EP-Berechnungshinweise aus dem lokalen Entwicklungsguide entfernt.
+- Kommentierten Legacy-Attributmarkup und unregistrierte Alt-Sheet-Dateien entfernt.
+- Prüfung für Manifest-Compatibility und entfernte Attribute-Marker ergänzt.
+
+### Migration Required
+- no
+
 ## [0.1.57] - 2026-12-22
 
 ### Changed
