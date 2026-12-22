@@ -6,6 +6,17 @@ import test from "node:test";
 const root = path.resolve(import.meta.dirname, "..");
 const read = (relativePath) => fs.readFileSync(path.join(root, relativePath), "utf8");
 
+test("character overview has no EP fields or recalculation controls", () => {
+  const sheet = read("templates/actors/character-sheet.hbs");
+  const logic = read("scripts/sheets/character-sheet.mjs");
+  const template = JSON.parse(read("template.json"));
+
+  assert.doesNotMatch(sheet, /EP gesamt|EP ausgegeben|EP aktualisieren|recalc-ep|epSpent|epTotal/i);
+  assert.doesNotMatch(logic, /recalc-ep|calculateSpentEpBreakdown|refreshEpSpent|EPSpentUpdated/i);
+  assert.equal("epSpent" in template.Actor.character.resources, false);
+  assert.equal("epTotal" in template.Actor.character.resources, false);
+});
+
 test("character template exposes Adaptability without the retired modifier fields", () => {
   const template = JSON.parse(read("template.json"));
   const character = template.Actor.character;

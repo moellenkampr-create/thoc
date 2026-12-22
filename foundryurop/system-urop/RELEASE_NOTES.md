@@ -1,5 +1,15 @@
 # URoP Foundry Release Notes
 
+## [0.1.56] - 2026-12-22
+
+### Removed
+- EP-Gesamt-, EP-Ausgegeben- und EP-Aktualisieren-Anzeigen aus der Charakterübersicht.
+- Automatische EP-Neuberechnung beim Ändern von Attributen oder Fokuswerten.
+- Legacy-Felder `system.resources.epSpent` und `system.resources.epTotal` werden bei der Migration entfernt.
+
+### Migration Required
+- yes
+
 ## [0.1.55] - 2026-09-05
 
 ### Changed

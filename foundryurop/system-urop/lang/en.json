@@ -59,9 +59,6 @@
       "FacetDelta": "Value",
       "Total": "Total",
       "FacetTotal": "Lead Attribute",
-      "EPTotal": "Total XP",
-      "EPSpent": "XP Spent",
-      "RecalculateEP": "Refresh XP Spent",
       "MoneyStores": "Money Holdings",
       "MoneyLabel": "Storage",
       "MoneyContents": "Contents/Currency",
@@ -112,7 +109,6 @@
       "InternalNote": "Internal Note"
     },
     "Help": {
-      "EPSpentRecalc": "Recalculates XP spent from natural attribute changes, skill levels, and maneuver costs.",
       "FocusAttributes": "Pick up to two lead attributes. Selecting a third one resets that change.",
       "FacetDelta": "The concrete attribute value within the lead attribute. Each step changes the value directly.",
       "ConsequenceSlots": "These values define how many input boxes for light, heavy, and critical consequences are shown on the Combat tab.",
@@ -267,7 +263,6 @@
       "Other": "Other"
     },
     "Notification": {
-      "EPSpentUpdated": "XP spent updated: {value}",
       "FocusMaxTwo": "A maximum of two lead attributes is allowed."
     },
     "Attr": {

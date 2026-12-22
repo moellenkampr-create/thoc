@@ -57,6 +57,8 @@ async function runSystemMigrations(fromVersion, toVersion) {
         actorUpdates["system.settings.combatDisplay.showArmor"] = true;
       }
       if (!foundry.utils.hasProperty(actor, "system.vehicleLinks")) actorUpdates["system.vehicleLinks"] = [];
+      if (foundry.utils.hasProperty(actor, "system.resources.epSpent")) actorUpdates["-=system.resources.epSpent"] = null;
+      if (foundry.utils.hasProperty(actor, "system.resources.epTotal")) actorUpdates["-=system.resources.epTotal"] = null;
 
       if (Object.keys(actorUpdates).length > 0) {
         await actor.update(actorUpdates);

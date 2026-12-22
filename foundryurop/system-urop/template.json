@@ -62,8 +62,6 @@
         "adaptability": 6
       },
       "resources": {
-        "epSpent": 0,
-        "epTotal": 600,
         "moneyStores": [
           {
             "label": "",

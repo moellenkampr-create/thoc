@@ -59,9 +59,6 @@
       "FacetDelta": "Wert",
       "Total": "Gesamt",
       "FacetTotal": "Leitattribut",
-      "EPTotal": "EP gesamt",
-      "EPSpent": "EP ausgegeben",
-      "RecalculateEP": "EP aktualisieren",
       "MoneyStores": "Geldbestände",
       "MoneyLabel": "Aufbewahrungsort",
       "MoneyContents": "Inhalt/Währung",
@@ -112,7 +109,6 @@
       "InternalNote": "Interne Notiz"
     },
     "Help": {
-      "EPSpentRecalc": "Berechnet EP ausgegeben aus natürlichen Attributsteigerungen, Fertigkeitsstufen und Manöverkosten.",
       "FocusAttributes": "Wähle bis zu zwei Leitattribute. Bei drei Auswahlen wird die Änderung zurückgesetzt.",
       "FacetDelta": "Konkreter Attributwert innerhalb des Leitattributs. Jede Stufe verändert den Wert direkt.",
       "ConsequenceSlots": "Die Anzahl bestimmt, wie viele Eingabefelder für leichte, schwere und kritische Konsequenzen auf der Kampfseite angezeigt werden.",
@@ -267,7 +263,6 @@
       "Other": "Sonstiges"
     },
     "Notification": {
-      "EPSpentUpdated": "EP ausgegeben aktualisiert: {value}",
       "FocusMaxTwo": "Es sind maximal zwei Leitattribute erlaubt."
     },
     "Attr": {

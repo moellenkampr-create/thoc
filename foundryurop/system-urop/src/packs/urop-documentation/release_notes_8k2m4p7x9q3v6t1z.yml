@@ -40,6 +40,14 @@ pages:
         <li><code>git diff --check</code>, Commit und Push ausfuehren.</li>
         <li>In Foundry ueber die Manifest-URL aktualisieren und Pack sowie Journal pruefen.</li>
         </ol>
+        <h2>0.1.56 - 2026-12-22</h2>
+        <h3>Entfernt</h3>
+        <ul>
+        <li>EP-Gesamt-, EP-Ausgegeben- und EP-Aktualisieren-Anzeigen aus der Charakterübersicht.</li>
+        <li>Automatische EP-Neuberechnung beim Ändern von Attributen oder Fokuswerten.</li>
+        </ul>
+        <h3>Migration erforderlich</h3>
+        <p>Ja. Legacy-Felder <code>system.resources.epSpent</code> und <code>system.resources.epTotal</code> werden entfernt.</p>
         <h2>0.1.55 - 2026-09-05</h2>
         <h3>Geaendert</h3>
         <ul>

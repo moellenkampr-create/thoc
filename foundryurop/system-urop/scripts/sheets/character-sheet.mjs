@@ -7,12 +7,9 @@ import {
   buildManeuverRollLabel,
   buildQuickhackRollLabel,
   buildSkillRollLabel,
-  calculateAttributeCost,
   calculateInitiativeBase,
-  calculateSpentEpBreakdown,
   formatRuleAnchorLabel,
   readSkillRuleAnchors,
-  roundCommercial,
   toFiniteNumber
 } from "../urop-calculations.mjs";
 
@@ -335,7 +332,6 @@ export class UropCharacterSheet extends ActorSheet {
     html.find('[data-action="roll-urop"]').on("click", this._onRollUrop.bind(this));
     html.find('[data-action="roll-skill-probe"]').on("click", this._onRollSkillProbe.bind(this));
     html.find('[data-action="roll-initiative"]').on("click", this._onRollInitiative.bind(this));
-    html.find('[data-action="recalc-ep"]').on("click", this._onRecalculateEp.bind(this));
 
     // Stepper buttons
     html.find('[data-action="attr-increment"]').on("click", (ev) => this._onStepValue(ev, 1));
@@ -387,10 +383,6 @@ export class UropCharacterSheet extends ActorSheet {
     return toFiniteNumber(value, fallback);
   }
 
-  _readLearnCostEp(item) {
-    return this._toFiniteNumber(item?.system?.learnCostEp ?? 0);
-  }
-
   _readSkillLevel(item) {
     return this._toFiniteNumber(item?.system?.level ?? item?.system?.rank ?? 0);
   }
@@ -426,27 +418,6 @@ export class UropCharacterSheet extends ActorSheet {
       prepared: "Vorbereitet"
     };
     return labels[usageWindow] || "-";
-  }
-
-  _attributeCost(value) {
-    return calculateAttributeCost(value);
-  }
-
-  _roundCommercial(value) {
-    return roundCommercial(value);
-  }
-
-  _calculateSpentEpBreakdown() {
-    return calculateSpentEpBreakdown({
-      attributes: this.actor.system.attributes || {},
-      skillItems: Array.from(this.actor.items.values()).filter((item) => item.type === "skill"),
-      readLearnCostEp: (item) => this._readLearnCostEp(item)
-    });
-  }
-
-  async _refreshEpSpent() {
-    const breakdown = this._calculateSpentEpBreakdown();
-    await this.actor.update({ "system.resources.epSpent": breakdown.total });
   }
 
   async _onRollUrop(event) {
@@ -532,15 +503,6 @@ export class UropCharacterSheet extends ActorSheet {
     };
   }
 
-  async _onRecalculateEp(event) {
-    event.preventDefault();
-
-    const breakdown = this._calculateSpentEpBreakdown();
-    await this.actor.update({ "system.resources.epSpent": breakdown.total });
-
-    ui.notifications.info(game.i18n.format("URoP.Notification.EPSpentUpdated", { value: breakdown.total }));
-  }
-
   _applyLockState(html) {
     html.find('[data-action="toggle-lock"]').each((_, btn) => {
       const path = btn.dataset.target;
@@ -603,7 +565,6 @@ export class UropCharacterSheet extends ActorSheet {
     const next = current + delta;
     input.val(next);
     await this.actor.update({ [path]: next });
-    await this._refreshEpSpent();
   }
 
   async _onToggleFocusAttribute(event) {
@@ -627,7 +588,6 @@ export class UropCharacterSheet extends ActorSheet {
     }
 
     await this.actor.update({ "system.meta.focus.leadAttributes": next });
-    await this._refreshEpSpent();
   }
 
   async _onToggleFocusLock(event) {
