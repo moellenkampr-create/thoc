@@ -42,23 +42,12 @@
           <textarea class="large" name="system.notes.backstory">{{actor.system.notes.backstory}}</textarea>
         </div>
       </div>
-    </div>
-
-    <div class="tab" data-group="primary" data-tab="attributes">
-      <div class="card focus-card">
-        <div class="field-header">
-          <label>{{localize "URoP.Field.FocusAttributes"}}</label>
-          <span class="hover-help help-icon" data-help="{{localize 'URoP.Help.FocusAttributes'}}">?</span>
-        </div>
-        <div class="focus-row">
-          <label><input type="checkbox" data-action="toggle-focus-attribute" data-attribute="koerper" {{#if isKoerperFocus}}checked{{/if}}/> Körper</label>
-          <label><input type="checkbox" data-action="toggle-focus-attribute" data-attribute="geist" {{#if isGeistFocus}}checked{{/if}}/> Geist</label>
-          <label><input type="checkbox" data-action="toggle-focus-attribute" data-attribute="praesenz" {{#if isPraesenzFocus}}checked{{/if}}/> Präsenz</label>
-          <button type="button" class="lock-btn" data-action="toggle-focus-lock" title="{{localize 'URoP.Field.FocusLock'}}">{{#if isFocusSelectionLocked}}🔒{{else}}🔓{{/if}}</button>
-        </div>
+      <div class="overview-attributes card">
+      <div class="field-header">
+        <h3>Attribute</h3>
+        <button type="button" class="lock-btn" data-action="toggle-focus-lock" title="Leitattributkennzeichnung und Werte sperren/entsperren">{{#if isFocusSelectionLocked}}🔒{{else}}🔓{{/if}}</button>
       </div>
       <div class="card special-attributes-card">
-        <div class="attr-header"><span class="attr-label">Sonderattribute</span></div>
         <div class="special-attribute-row">
           <span class="facet-label" title="Belastbarkeit gegen nicht natürliche Veränderungen an Körper und Attributen">Anpassbarkeit</span>
           <input type="number" name="system.specialAttributes.adaptability" value="{{adaptability}}" min="0" step="0.1"/>
@@ -66,36 +55,24 @@
       </div>
       <div class="grid three-col">
         {{#each attributeGroups as |group|}}
-        <div class="card attr-card">
+        <div class="card attr-card overview-attribute-card">
           <div class="attr-header">
-            <span class="attr-label hover-help" data-help="{{localize group.help}}">{{group.label}}</span>
-            <div class="lead-values">
-              <input type="number" class="lead-derived-value" value="{{lookup ../leadAttributeDerived group.key}}" title="{{localize 'URoP.Field.FacetDelta'}}" readonly/>
-              <input type="number" class="lead-attribute-value" value="{{lookup ../leadAttributeValues group.key}}" readonly/>
-            </div>
+            <label class="lead-marker-label"><input type="checkbox" data-action="toggle-focus-attribute" data-attribute="{{group.key}}" {{#if (uropEq group.key "koerper")}}{{#if ../isKoerperFocus}}checked{{/if}}{{/if}}{{#if (uropEq group.key "geist")}}{{#if ../isGeistFocus}}checked{{/if}}{{/if}}{{#if (uropEq group.key "praesenz")}}{{#if ../isPraesenzFocus}}checked{{/if}}{{/if}}/> Leitattribut</label>
+            <div class="lead-values"><span class="lead-value-label">{{group.label}}</span><input type="number" class="lead-attribute-value overview-lead-value" value="{{lookup ../leadAttributeValues group.key}}" step="1" readonly/></div>
           </div>
           <hr class="attr-divider"/>
-          <div class="facet-head">
-            <span></span>
-            <span class="facet-col-head facet-col-delta hover-help" data-help="{{localize 'URoP.Help.FacetDelta'}}">{{localize "URoP.Field.FacetDelta"}}</span>
-            <span class="facet-col-head">{{localize "URoP.Field.Total"}}</span>
-            <span></span>
-          </div>
           {{#each group.attributes as |attribute|}}
           <div class="facet-row">
             <span class="facet-label hover-help" data-help="{{localize attribute.[2]}}">{{attribute.[1]}}</span>
-            <div class="facet-stepper">
-              <button type="button" class="stepper-btn" data-action="facet-decrement" data-path="system.attributes.{{attribute.[0]}}">−</button>
-              <input type="number" class="facet-value" name="system.attributes.{{attribute.[0]}}" value="{{lookup ../../actor.system.attributes attribute.[0]}}" data-locked="true" readonly/>
-              <button type="button" class="stepper-btn" data-action="facet-increment" data-path="system.attributes.{{attribute.[0]}}">+</button>
-            </div>
-            <input type="number" class="facet-total-input" value="{{lookup ../../attributeTotals attribute.[0]}}" readonly/>
-            <button type="button" class="lock-btn" data-action="toggle-lock" data-target="system.attributes.{{attribute.[0]}}" title="Bearbeiten sperren/entsperren">🔒</button>
+            <input type="number" class="facet-value overview-facet-value" name="system.attributes.{{attribute.[0]}}" value="{{lookup ../../actor.system.attributes attribute.[0]}}" step="1" data-locked="true" readonly/>
+            <input type="number" class="facet-total-input overview-facet-total" value="{{lookup ../../attributeTotals attribute.[0]}}" step="1" readonly/>
+            <button type="button" class="lock-btn" data-action="toggle-lock" data-target="system.attributes.{{attribute.[0]}}" title="Attribut bearbeiten/sperren">🔒</button>
           </div>
           {{/each}}
         </div>
         {{/each}}
       </div>
+    </div>
     </div>
 
     <!-- Legacy attribute markup retained only for review history; not rendered. -->
@@ -558,7 +535,6 @@
 
   <nav class="sheet-tabs tabs" data-group="primary">
     <a class="item" data-tab="overview">{{localize "URoP.Tab.Overview"}}</a>
-    <a class="item" data-tab="attributes">{{localize "URoP.Tab.Attributes"}}</a>
     <a class="item" data-tab="skills">{{localize "URoP.Tab.Skills"}}</a>
     <a class="item" data-tab="combat">{{localize "URoP.Tab.Combat"}}</a>
     <a class="item" data-tab="cybercombat">Cyberkampf</a>

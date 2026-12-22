@@ -607,6 +607,36 @@
 }
 
 /* ── Attribut-Karte ── */
+.urop-sheet .overview-attributes {
+  grid-column: 1 / -1;
+  margin-top: 12px;
+}
+
+.urop-sheet .overview-attribute-card .facet-row {
+  grid-template-columns: minmax(72px, 1fr) 48px 48px 22px;
+}
+
+.urop-sheet .overview-facet-value,
+.urop-sheet .overview-facet-total,
+.urop-sheet .overview-lead-value {
+  width: 48px;
+  min-width: 48px;
+  text-align: center;
+}
+
+.urop-sheet .lead-marker-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.78rem;
+  color: var(--urop-muted);
+}
+
+.urop-sheet .lead-value-label {
+  font-weight: 700;
+  color: var(--urop-accent);
+}
+
 .urop-sheet .attr-card {
   display: flex;
   flex-direction: column;

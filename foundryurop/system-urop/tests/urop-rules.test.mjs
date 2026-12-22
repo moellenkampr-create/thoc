@@ -17,6 +17,19 @@ test("character overview has no EP fields or recalculation controls", () => {
   assert.equal("epTotal" in template.Actor.character.resources, false);
 });
 
+test("character overview includes attributes and removes the attributes tab", () => {
+  const sheet = read("templates/actors/character-sheet.hbs");
+  const activeSheet = sheet.replace(/<!--[\s\S]*?-->/g, "");
+
+  assert.match(activeSheet, /data-tab="overview"/);
+  assert.match(activeSheet, /overview-attributes/);
+  assert.match(activeSheet, /overview-facet-value/);
+  assert.match(activeSheet, /overview-lead-value/);
+  assert.match(activeSheet, /data-action="toggle-focus-lock"/);
+  assert.doesNotMatch(activeSheet, /<a class="item" data-tab="attributes"/);
+  assert.equal((activeSheet.match(/data-tab="attributes"/g) || []).length, 0);
+});
+
 test("character template exposes Adaptability without the retired modifier fields", () => {
   const template = JSON.parse(read("template.json"));
   const character = template.Actor.character;
@@ -28,7 +41,7 @@ test("character template exposes Adaptability without the retired modifier field
   assert.equal("modifiersText" in character, false);
   assert.match(sheet, /system\.specialAttributes\.adaptability/);
   const renderedSheet = sheet.replace(/<!--[\s\S]*?-->/g, "");
-  assert.equal((renderedSheet.match(/<div class="tab"[^>]+data-tab="attributes"/g) || []).length, 1);
+  assert.equal((renderedSheet.match(/<div class="tab"[^>]+data-tab="attributes"/g) || []).length, 0);
   assert.doesNotMatch(renderedSheet, /attributeModifiers|leadAttributeModifiers|modifiersText/);
 });
 

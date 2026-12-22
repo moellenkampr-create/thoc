@@ -1,5 +1,15 @@
 # URoP Foundry Release Notes
 
+## [0.1.57] - 2026-12-22
+
+### Changed
+- Der separate Attribute-Tab wurde entfernt; Körper, Geist und Präsenz erscheinen auf der Übersichtsseite.
+- Attribute und Leitattributwerte werden ganzzahlig dargestellt.
+- Die Leitattributkennzeichnung steht vor dem jeweiligen Leitattributwert und erhält eine gemeinsame Sperr-/Freischaltsteuerung.
+
+### Migration Required
+- no
+
 ## [0.1.56] - 2026-12-22
 
 ### Removed

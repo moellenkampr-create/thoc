@@ -40,6 +40,15 @@ pages:
         <li><code>git diff --check</code>, Commit und Push ausfuehren.</li>
         <li>In Foundry ueber die Manifest-URL aktualisieren und Pack sowie Journal pruefen.</li>
         </ol>
+        <h2>0.1.57 - 2026-12-22</h2>
+        <h3>Geaendert</h3>
+        <ul>
+        <li>Der separate Attribute-Tab wurde entfernt; Körper, Geist und Präsenz erscheinen auf der Übersichtsseite.</li>
+        <li>Attribute und Leitattributwerte werden ganzzahlig dargestellt.</li>
+        <li>Leitattributkennzeichnung und gemeinsamer Sperrbutton stehen direkt vor beziehungsweise neben den Leitattributwerten.</li>
+        </ul>
+        <h3>Migration erforderlich</h3>
+        <p>Nein.</p>
         <h2>0.1.56 - 2026-12-22</h2>
         <h3>Entfernt</h3>
         <ul>
